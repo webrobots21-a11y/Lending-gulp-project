@@ -1,0 +1,35 @@
+{
+  "name": "start__gulp",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Fedosova Julia",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.4",
+    "gulp": "^4.0.2",
+    "gulp-clean": "^0.4.0",
+    "gulp-concat": "^2.6.1",
+    "gulp-iconfont": "^12.0.0",
+    "gulp-iconfont-css": "^3.0.0",
+    "gulp-newer": "^1.4.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-svg-sprite": "^2.0.3",
+    "gulp-uglify-es": "^3.0.0",
+    "gulp-webp": "^5.1.0",
+    "sass": "^1.93.2",
+    "swiper": "^12.0.3",
+    "vinyl-buffer": "^1.0.1",
+    "vinyl-source-stream": "^2.0.0"
+  },
+  "dependencies": {
+    "browserify": "^17.0.1",
+    "gulp-imagemin": "^7.1.0"
+  }
+}
